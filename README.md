@@ -34,3 +34,4 @@ python app.py
 - `app.py` - simple Flask web app for Vercel
 - `requirements.txt` - Flask
 - `vercel.json` - Vercel rewrite to `app.py`
+Setup on my laptop: Python 3.14, scikit-learn, CV score 0.88125, test score 0.825
